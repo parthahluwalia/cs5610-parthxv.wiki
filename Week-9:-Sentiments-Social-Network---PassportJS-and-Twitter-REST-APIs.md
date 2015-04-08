@@ -1,0 +1,3 @@
+So this week I learned the new Twitter Strategy for PassportJS to log in to a user's Twitter Account. In order to support logging in to a user's Twitter account, we have to provide valid consumer key and consumer tokens in the app along with the callback URL that is also set in the app itself.
+
+I also used various Twitter REST APIs this week - to search people, an app user's friends on twitter, their followers - to name a few. All of their implementation could be referred from the experiments that have been performed this week.
